@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sample HTML Page</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <p id ="demo"></p>
+    <p id="demo2"></p>
+    <p id ="error"></p>
+    <p id = "result"></p>
+    <script>
+        code1=123
+        code2=23
+        name="John"
+        marks=95
+        num1=10
+        num2=Number(num1)
+
+        document.getElementById("demo").innerHTML = code1+code2
+        document.getElementById("demo2").innerHTML = String(code1)+String(code2)
+        try{
+            alert ("Welcome to the JavaScript world!")
+        }
+        catch(error){
+            document.getElementById("error").innerHTML= error.message;
+        }
+        function add(){
+            var c = 2+3
+        }
+        add = (a, b) => a + b;
+        document.getElementById("result").innerHTML = add(5, 7);
+
+
+    </script>
+</html>
